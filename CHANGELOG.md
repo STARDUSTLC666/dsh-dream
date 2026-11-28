@@ -1,5 +1,10 @@
 # 更新记录
 
+## 0.20.1 (2026-11-28)
+
+- 更新详情页现在会保留较新检查的结果，慢轮询返回时不再把版本或任务状态退回旧值。
+- Keep newer update-check results and job status when an older background request finishes later.
+
 ## 0.20.0 (2026-11-28)
 
 - **DeepSeek Harness `0.2.2-rc.3` 全栈深度原生适配**：

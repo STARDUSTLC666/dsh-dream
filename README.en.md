@@ -2,9 +2,9 @@
 
 # Dream
 
-> **Turn completed DeepSeek Harness tasks into human-verified lessons ready for the next run.**
+> **Keep the lessons from a finished task available for the next one.**
 
-Native task-memory workbench for DeepSeek Harness (`>=0.2.2-rc.3`): opens in the **Tactile Triage Deck (`Deck`)** with 1-click classic `List` toggle, 13 bright styles × 8 fonts, and 8 UI locales.
+Review suggestions alongside the original DeepSeek Harness conversation and check for sensitive details before accepting them. Future tasks can recall accepted notes. Preview changes to `AGENTS.md` before writing and roll them back if needed. Requires DSH `>=0.2.2-rc.3`.
 
 [![npm](https://img.shields.io/npm/v/@stardustlc/dsh-dream)](https://www.npmjs.com/package/@stardustlc/dsh-dream) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-dream-downloads.svg)](https://www.npmjs.com/package/@stardustlc/dsh-dream) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-dream-total-downloads.svg)](https://www.npmjs.com/package/@stardustlc/dsh-dream)
 

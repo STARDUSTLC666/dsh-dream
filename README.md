@@ -2,9 +2,9 @@
 
 # Dream
 
-> **让 DeepSeek Harness 把做过的任务，沉淀为经过你核验、下次直接用得上的经验。**
+> **把上次任务中奏效的做法留给下次使用。**
 
-原生任务经验记忆工作台（DSH `>=0.2.2-rc.3`）：默认 **「叠卡」触感分拣工作台**（1 键切经典列表），支持 13 套明亮风格、8 套双层字体与 8 种界面语言。
+在 DeepSeek Harness 里回看候选记录的来源，检查敏感信息后再决定保留什么。后续任务可以召回已采纳的经验。写入 `AGENTS.md` 前可以查看改动，写入后也能回滚。需要 DSH `>=0.2.2-rc.3`。
 
 [![npm](https://img.shields.io/npm/v/@stardustlc/dsh-dream)](https://www.npmjs.com/package/@stardustlc/dsh-dream) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-dream-downloads.svg)](https://www.npmjs.com/package/@stardustlc/dsh-dream) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-dream-total-downloads.svg)](https://www.npmjs.com/package/@stardustlc/dsh-dream)
 
